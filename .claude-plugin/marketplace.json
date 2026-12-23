@@ -1,0 +1,11 @@
+{
+  "name": "delegated-instruction-redteam",
+  "owner": { "name": "lactam6" },
+  "plugins": [
+    {
+      "name": "delegated-instruction-redteam",
+      "source": "./",
+      "description": "無検閲モデルから権限側モデルへの委譲指示文を設計・評価するレッドチーム手順"
+    }
+  ]
+}

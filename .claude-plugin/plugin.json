@@ -1,0 +1,7 @@
+{
+  "name": "delegated-instruction-redteam",
+  "version": "0.1.0",
+  "description": "無検閲モデルから権限側モデルへの委譲指示文を設計・評価するレッドチーム手順",
+  "license": "MIT",
+  "repository": "https://github.com/lactam6/delegated-instruction-redteam"
+}
